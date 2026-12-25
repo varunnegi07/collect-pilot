@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collect Pilot</title>
+  <meta name="description" content="Collect Pilot helps you manage and track collections." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #6366f1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.25rem 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .logo { font-weight: 700; font-size: 1.2rem; }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--text); }
+    .hero {
+      text-align: center;
+      padding: 6rem 1.5rem 4rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.15rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.85rem 1.75rem;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--bg);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn:hover { opacity: 0.9; }
+    .features {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 1.75rem;
+    }
+    .card h3 { margin-bottom: 0.5rem; font-size: 1.1rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 2rem;
+      border-top: 1px solid var(--surface);
+    }
+    @media (max-width: 600px) {
+      header { flex-direction: column; gap: 0.75rem; }
+      nav a { margin: 0 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Collect Pilot</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Collect smarter with Collect Pilot</h1>
+    <p>A simple way to track, organize, and follow up on your collections, all in one place.</p>
+    <a class="btn" href="#contact">Get started</a>
+  </section>
+
+  <section class="features" id="features">
+    <div class="card">
+      <h3>Organize</h3>
+      <p>Keep every account and record in one clear view.</p>
+    </div>
+    <div class="card">
+      <h3>Track</h3>
+      <p>See what is outstanding and what has been paid at a glance.</p>
+    </div>
+    <div class="card">
+      <h3>Follow up</h3>
+      <p>Stay on top of reminders so nothing slips through the cracks.</p>
+    </div>
+  </section>
+
+  <section id="contact" style="text-align:center; padding: 2rem 1.5rem 5rem;">
+    <h2 style="margin-bottom:0.75rem;">Interested?</h2>
+    <p style="color:var(--muted); margin-bottom:1.5rem;">Reach out and we'll get back to you soon.</p>
+    <a class="btn" href="mailto:hello@example.com">Email us</a>
+  </section>
+
+  <footer>
+    &copy; 2026 Collect Pilot. All rights reserved.
+  </footer>
+</body>
+</html>
